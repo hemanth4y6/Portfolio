@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 520 320" width="520" height="320" fill="none" stroke="#163dc6" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+<style>
+@media (prefers-color-scheme: dark) {
+  svg { stroke: #a8c5ff }
+  [fill="#e4efff"] { fill: #102042 }
+}
+</style>
+<defs>
+<g id="tower" fill="#e4efff">
+<path d="M-15 282l2-194h26l2 194M-10 279V102h20v177m-13 0V103m6 0v176"/>
+<path d="M-16 94v-7h32v7l-5 4h-22zM-13 87V60h26v27M-13 83h26m-21 0V66q8-12 16 0v17m-8 0V62"/>
+<path d="M-18 61v-6h36v6l-5 5h-26zM-13 55V44h26v11M-15 44C-23 30-4 29 0 16c4 13 23 14 15 28zM0 16V0m-3 11h6m-7 5h8M-10 40q5-4 10-20 5 16 10 20M-14 48h28"/>
+<path d="M-18 126v-6h36v6l-6 8h-24zM-15 121v-11h30v11m-26-4v-6m5 6v-6m6 6v-6m6 6v-6m5 6v-6M-16 171v-6h32v6l-5 6h-22zM-16 206v-7h32v7l-5 6h-22zM-16 256h32v6h-32z"/>
+</g>
+<g id="arch"><path d="M0 25V10Q0 4 7 1q7 3 7 9v15zm4 0V12q0-4 3-6 3 2 3 6v13" /></g>
+<g id="row"><use xlink:href="#arch" x="0"/><use xlink:href="#arch" x="18"/><use xlink:href="#arch" x="36"/><use xlink:href="#arch" x="54"/><use xlink:href="#arch" x="72"/><use xlink:href="#arch" x="90"/><use xlink:href="#arch" x="108"/><use xlink:href="#arch" x="126"/><use xlink:href="#arch" x="144"/></g>
+<g id="bal"><path d="M0 0v-6l4-4 4 4v6z"/></g>
+<g id="city"><path d="M0 280v-31h16v-13h5v-6h3v6h4v14h9v-19h6v-6h7v6h4v19h11v-15h7v-11h2v10h6v12h9v-25h3v-13h2v13h5v59m-90-19h5m-5 6h5m12-7v7m14 0v-8m6 0v8m19 0v-9m6 0v9m11-3v-8"/></g>
+</defs>
+<g opacity=".4" stroke-width="1">
+<path d="M34 283h456M66 291h388M136 299h200M108 130h305M213 39h184M80 195h345M153 26v285m214-285v285M260 70v225" stroke-dasharray="8 6"/>
+<circle cx="260" cy="190" r="105"/><path d="M6 275h501M25 280h470M5 287h217m158 0h121M26 253h109m252 0h111"/>
+<use xlink:href="#city" x="35"/><use xlink:href="#city" transform="translate(485) scale(-1 1)"/>
+</g>
+<g stroke-width="1.2"><path d="M22 169h65q-5-7-15-6-5-16-17-9-11-24-24 1m395 20h76m-93-8h68q-8-9-17-7-12-24-26-2-9-2-15 4M67 99q7-3 13 4 3-8 12-9m16 9q5 0 9 5 4-6 9-6m260-18q8-4 16 3 4-9 15-9"/></g>
+<g transform="translate(260 2)">
+<g opacity=".7"><use xlink:href="#tower" transform="translate(-76 46) scale(.77)"/><use xlink:href="#tower" transform="translate(76 46) scale(.77)"/></g>
+<path d="M-104 280V124h208v156H71v-18c0-49-23-61-71-88-48 27-71 39-71 88v18z" fill="#e4efff"/>
+<path d="M-89 279v-26Q-89 201 0 160q89 41 89 93v26M-82 280v-27Q-82 207 0 167q82 40 82 86v27M-103 156h206m-206 4h206m-207-40h208v5h-208zm3 68h44m114 0h45m-207 33h19m170 0h19"/>
+<use xlink:href="#row" x="-79" y="129"/><use xlink:href="#arch" x="-97" y="129"/><use xlink:href="#arch" x="83" y="129"/>
+<g stroke-width="1.1"><use xlink:href="#bal" x="-98" y="119"/><use xlink:href="#bal" x="-89" y="119"/><use xlink:href="#bal" x="-80" y="119"/><use xlink:href="#bal" x="-71" y="119"/><use xlink:href="#bal" x="-62" y="119"/><use xlink:href="#bal" x="-53" y="119"/><use xlink:href="#bal" x="-44" y="119"/><use xlink:href="#bal" x="-35" y="119"/><use xlink:href="#bal" x="-26" y="119"/><use xlink:href="#bal" x="-17" y="119"/><use xlink:href="#bal" x="-8" y="119"/><use xlink:href="#bal" x="1" y="119"/><use xlink:href="#bal" x="10" y="119"/><use xlink:href="#bal" x="19" y="119"/><use xlink:href="#bal" x="28" y="119"/><use xlink:href="#bal" x="37" y="119"/><use xlink:href="#bal" x="46" y="119"/><use xlink:href="#bal" x="55" y="119"/><use xlink:href="#bal" x="64" y="119"/><use xlink:href="#bal" x="73" y="119"/><use xlink:href="#bal" x="82" y="119"/><use xlink:href="#bal" x="91" y="119"/></g>
+<g fill="#e4efff"><circle cy="149" r="14"/><circle cy="149" r="10"/><path d="M0 141v8l6 3"/></g>
+<path d="M-85 203v-11h9m161 11v-11h-9M-20 119v-10h40v10M-14 109q-2-9 14-16 16 7 14 16M0 92v-8m-4 5h8"/>
+<use xlink:href="#tower" x="-107"/><use xlink:href="#tower" x="107"/>
+<path d="M-134 280h268m-276 4h284m-267 5h105m39 0h79"/>
+</g></svg>
