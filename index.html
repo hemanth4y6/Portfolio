@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S Hemanth Reddy | Full-Stack Developer</title>
+<meta name="description" content="S Hemanth Reddy, computer science student at GRIET in Hyderabad. Explore full-stack projects in career matching, threat visualization and access simulation.">
+<meta name="theme-color" content="#e6f1ff">
+<script>
+  // Set the saved palette before styles load and before the first paint.
+  try {
+    if (localStorage.getItem('hemanth.portfolio.lamp') === 'off') {
+      document.documentElement.classList.add('dim');
+      document.querySelector('meta[name="theme-color"]').content = '#102452';
+    }
+  } catch { /* Storage can be unavailable in private browsing. */ }
+</script>
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" as="font" type="font/woff2" href="assets/inter.woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=9">
+<script defer src="main.js?v=13"></script><script defer src="lamp.js?v=12"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div class="paper" id="hr-blue-lamp">
+<header class="wrap">
+<a class="brand" href="#top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><g fill="none" stroke="#153bce" stroke-width="5.4"><path d="M20 1v38M1 20h38M6.5 6.5l27 27m0-27-27 27"/></g></svg> Hemanth Reddy</a>
+<nav aria-label="Main"><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="resume button" href="assets/Hemanth-Reddy-Resume.pdf" download><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8m-8 4h6"/></svg>Résumé</a>
+</header>
+<div class="hero wrap" id="main" tabindex="-1">
+<div class="intro">
+<h1>S Hemanth<br><span>Reddy<svg aria-hidden="true" viewBox="0 0 330 23" preserveAspectRatio="none"><path d="M3 18Q129 -3 324 10Q163 2 19 19M32 13Q218 -1 326 12"/></svg></span></h1>
+<p class="role">Full-Stack Developer<br>&amp; Computer Science Student</p>
+<p class="open">Open to internships and full-time roles.</p>
+<div class="cta"><a class="button solid" href="#work">View projects</a><a class="button" href="#contact">Get in touch</a></div>
+<button id="motion-choice" type="button" hidden>Enable page motion</button>
+</div>
+<div class="drawing" role="group" aria-label="Interactive desk lamp">
+<div class="stage">
+<div class="floor"></div>
+<img class="poster" src="assets/lamp.webp" width="864" height="864" alt="Cobalt desk lamp, half technical sketch and half finished model">
+<button type="button" role="switch" aria-checked="true" class="switch" aria-label="Desk lamp" title="Switch lamp off for dark mode" aria-describedby="lamp-help"><canvas width="864" height="864" aria-hidden="true"></canvas></button>
+<div class="seam" aria-hidden="true"><span></span></div>
+<input class="divider" type="range" aria-label="Sketch and finished lamp comparison" min="0" max="100" value="47">
+</div>
+<div class="lamp-tools">
+<button class="sketch" title="Show sketch or return to comparison">Sketch</button>
+<button class="final" title="Show finished model or return to comparison">Final</button>
+</div>
+<span id="lamp-help" class="sr">Scroll to turn the lamp with the light on or off. Switch the lamp off for dark mode or on for light mode. Idle rotation pauses in dark mode. Drag the lamp or use the left and right keys to turn it.</span>
+</div></div></div>
+<main>
+<section id="work" aria-labelledby="selected" aria-roledescription="carousel">
+<div class="showcase">
+<div class="work-head wrap"><h2 id="selected">Selected work</h2><div class="view" role="group" aria-label="Project view">
+<button id="gallery" aria-pressed="true">Gallery</button><button id="list" aria-pressed="false">List</button></div></div>
+<div class="deck" role="group" aria-label="Projects">
+<a class="slide career" href="#project-career" aria-label="View CareerMatch AI case study" data-name="CareerMatch AI">
+<div class="story"><span class="field">AI & career development</span><h3>CareerMatch AI</h3><p>See how your résumé matches a role, which skills count toward your score and what to learn next.</p><small>React · TypeScript · Node.js · FastAPI</small><span class="details">View case study</span></div>
+<div class="screen"><div class="window"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="shot"><img src="assets/career-screen.webp" alt="CareerMatch showing the breakdown of a sample résumé match" draggable="false" loading="lazy"></div></div></div></a>
+<a class="slide watch" href="#project-watch" aria-label="View CyberWatch case study" data-name="CyberWatch">
+<div class="story"><span class="field">Threat intelligence</span><h3>CyberWatch</h3><p>Explore a world map of security reports and trace individual events back to their sources.</p><small>Python · FastAPI · SQLite · WebSockets</small><span class="details">View case study</span></div>
+<div class="screen"><div class="window"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="shot"><img src="assets/watch-screen.webp" alt="CyberWatch globe with archived security reports" draggable="false" loading="lazy"></div></div></div></a>
+<a class="slide twin" href="#project-twin" aria-label="View CyberTwin 2.0 case study" data-name="CyberTwin 2.0">
+<div class="story"><span class="field">Access simulation</span><h3>CyberTwin 2.0</h3><p>Test a permission change against a company’s workflows before rolling it out.</p><small>React · NetworkX · OR-Tools · SQLite</small><span class="details">View case study</span></div>
+<div class="screen"><div class="window"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="shot"><img src="assets/overview.webp" alt="Access policies and workflow health in the fictional Aster Group demo" draggable="false" loading="lazy"></div></div></div></a>
+</div>
+<div class="wrap rail">
+<div class="dots" aria-label="Choose project" role="group"><button aria-label="Show CareerMatch AI"></button><button aria-label="Show CyberWatch"></button><button aria-label="Show CyberTwin 2.0"></button></div>
+<span class="sr" role="status" id="current"></span>
+<div class="move"><button id="prev" aria-label="Previous project"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><button id="next" aria-label="Next project"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div>
+</div>
+</div>
+<div class="cases wrap">
+<article id="project-career" aria-labelledby="career-heading"><div class="case-content">
+<span class="meta">Full-stack · NLP</span><h2 id="career-heading">CareerMatch AI</h2><p class="lead">A career platform that explains how a résumé matches a role and which skills to learn next.</p>
+<figure><a href="assets/career-screen.webp" target="_blank" rel="noopener" aria-label="Open full-size CareerMatch AI screenshot in a new tab"><img src="assets/career-screen.webp" loading="lazy" alt="Role matching with a sample applicant. The scores compare skills with example roles."></a><figcaption>Role matching with a sample applicant. The scores compare skills with example roles.</figcaption></figure>
+<h3>What I built</h3><p>I built a review step between uploading a résumé and matching it to jobs. Students can correct the skills extracted from PDF, DOCX or text files before those skills influence their results.</p><p>The ranking combines skill fit, semantic similarity and experience. The dashboard breaks down each score, suggests learning resources and keeps application notes and interview dates in one place.</p>
+<h3>Tools and technologies</h3><p>React, TypeScript, Node.js, Express, FastAPI, PostgreSQL, Sentence Transformers</p>
+<a class="button solid" href="https://github.com/hemanth4y6/Career-Match-AI" target="_blank" rel="noopener">View on GitHub</a>
+</div></article>
+<article id="project-watch" aria-labelledby="watch-heading"><div class="case-content">
+<span class="meta">Data visualization · Security</span><h2 id="watch-heading">CyberWatch</h2><p class="lead">A global dashboard that brings threat advisories and security news together on an interactive globe.</p>
+<figure><a href="assets/watch-screen.webp" target="_blank" rel="noopener" aria-label="Open full-size CyberWatch screenshot in a new tab"><img src="assets/watch-screen.webp" loading="lazy" alt="Local replay of archived public reports. The activity shown here is historical."></a><figcaption>Local replay of archived public reports. The activity shown here is historical.</figcaption></figure>
+<h3>What I built</h3><p>I built a FastAPI service to collect reports from 11 sources, including CISA, NVD and AlienVault OTX. It converts different feed formats into consistent event records in SQLite.</p><p>I connected the globe and activity feed to WebSocket updates so visitors can inspect an event, see its severity and follow its source without refreshing the page.</p>
+<h3>Tools and technologies</h3><p>Python, FastAPI, SQLite, APScheduler, JavaScript, WebSockets</p>
+<a class="button solid" href="https://github.com/hemanth4y6/CyberWatch" target="_blank" rel="noopener">View on GitHub</a>
+</div></article>
+<article id="project-twin" aria-labelledby="twin-heading"><div class="case-content">
+<span class="meta">Simulation · Optimization</span><h2 id="twin-heading">CyberTwin 2.0</h2><p class="lead">A digital twin that tests changes to access policies before they affect real business workflows.</p>
+<figure><a href="assets/twin-screen.webp" target="_blank" rel="noopener" aria-label="Open full-size CyberTwin 2.0 screenshot in a new tab"><img src="assets/twin-screen.webp" loading="lazy" alt="Permission map for Aster Group, a fictional company in the demo."></a><figcaption>Permission map for Aster Group, a fictional company in the demo.</figcaption></figure>
+<h3>What I built</h3><p>I modeled relationships between roles, services and permissions as a graph. The simulator flags access that falls outside an approved policy and checks what would happen if that access changed.</p><p>I compared greedy selection with a CP-SAT solver to find a set of controls within budget while protecting mandatory workflows. All changes remain inside the simulation.</p><figure><a href="assets/overview.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/overview.webp" alt="CyberTwin security overview with policy violations and workflow health"></a><figcaption>Checking the fictional company’s access policies before a simulation.</figcaption></figure>
+<h3>Tools and technologies</h3><p>React, Python, FastAPI, NetworkX, OR-Tools, SQLite</p>
+<p class="meta">Local demo · No public repository</p>
+</div></article>
+</div></section>
+<section id="skills" class="wrap" aria-labelledby="skill-heading">
+<div class="skills-head"><h2 id="skill-heading">Technical skills</h2><label class="filter" hidden>Show skills for <select aria-label="Show skills for"><option value="all">All skills</option><option value="career">CareerMatch AI</option><option value="watch">CyberWatch</option><option value="twin">CyberTwin 2.0</option></select></label></div>
+<div class="skill-grid"><section><svg viewBox="0 0 48 48" aria-hidden="true"><path d="m18 12-12 12 12 12m12-24 12 12-12 12M28 6l-8 36"/></svg><h3>Languages</h3><p>Python, Java, JavaScript, SQL, C</p></section><section><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="7" width="40" height="34" rx="4"/><path d="M4 16h40M10 11.5h1m5 0h1M11 23h10v11H11zm16 0h10m-10 6h7"/></svg><h3>Frontend</h3><p>React, TypeScript, HTML, CSS, Tailwind CSS</p></section><section><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="6" width="38" height="15" rx="4"/><rect x="5" y="27" width="38" height="15" rx="4"/><path d="M12 13h1m5 0h1m-7 21h1m5 0h1m11-21h6m-6 21h6"/></svg><h3>Backend</h3><p>Node.js, Express, FastAPI, Flask, REST APIs, WebSockets</p></section><section><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="11" rx="16" ry="6"/><path d="M8 11v26c0 8 32 8 32 0V11M8 24c0 8 32 8 32 0"/></svg><h3>Databases</h3><p>PostgreSQL, MySQL, SQLite</p></section><section><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="9" cy="11" r="4"/><circle cx="9" cy="37" r="4"/><circle cx="38" cy="9" r="4"/><circle cx="38" cy="39" r="4"/><circle cx="24" cy="24" r="5"/><path d="m12 14 8 7m-8 13 8-7m8-7 7-8m-7 16 7 8M9 15v18m29-20v22"/></svg><h3>AI & data</h3><p>LLMs, NLP, prompt engineering, Sentence Transformers, scikit-learn, Pandas, NumPy</p></section><section><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="12" cy="8" r="4"/><circle cx="12" cy="40" r="4"/><circle cx="36" cy="12" r="4"/><path d="M12 12v24m24-20c0 17-24 3-24 19"/></svg><h3>Tools</h3><p>Git, GitHub, VS Code</p></section></div>
+<p class="sr" id="filter-info" role="status"></p>
+</section>
+<section id="about" aria-labelledby="story-title">
+<div class="wrap profile">
+<div class="location"><h2 id="story-title">About me</h2><figure><img src="assets/hyderabad.svg?v=9" width="520" height="320" alt="A line drawing of Charminar" loading="lazy"><figcaption>Hyderabad, India</figcaption></figure></div>
+<div class="profile-copy"><p class="bio">I’m Hemanth, a computer science student who likes working on both sides of a web app.</p>
+<p>In CareerMatch AI, that meant building the matching logic and then figuring out how to explain a score to the person reading it. That’s the part of full-stack development I enjoy most.</p>
+<p>Outside class, I lead logistics for GRIET’s E-Cell. I work with more than 20 volunteers to organize venues, resources and guest arrangements.</p>
+<div class="timeline">
+<div><span>2024 – 2028</span><h3>B.Tech in Computer Science and Data Science</h3><p>Gokaraju Rangaraju Institute of Engineering and Technology</p></div>
+<div><span>Jul 2025 – Present</span><h3>Logistics Lead</h3><p>E-Cell, GRIET</p></div>
+</div>
+<details><summary>Certifications &amp; training</summary><ul><li>Google AI Essentials · Google, 2026</li><li>AI Fluency · Claude, 2026</li><li>Advanced Software Engineering Job Simulation · Walmart on Forage, 2026</li><li>Java Programming · HackerRank, 2025</li></ul></details>
+</div></div></section>
+</main>
+<footer id="contact" class="paper"><div class="wrap"><h2>Get in touch</h2>
+<div class="email"><a href="mailto:hemanthreddysherikari@gmail.com">hemanthreddysherikari@gmail.com</a><button id="copy" hidden aria-label="Copy email address" title="Copy email"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></svg></button><span role="status"></span></div>
+<div class="end"><a href="https://github.com/hemanth4y6">GitHub</a><a href="https://www.linkedin.com/in/hemanthreddysherikari/">LinkedIn</a><a href="assets/Hemanth-Reddy-Resume.pdf" download>Download résumé</a><a href="#top">Back to top</a></div>
+</div></footer>
+<dialog aria-label="Project details"><div class="dialog-top"><button class="close">Close <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div class="content"></div></dialog>
+</body></html>
